@@ -1,0 +1,13 @@
+{
+  "name": "@malibu-ai/cloudflare-workers",
+  "version": "0.1.0",
+  "description": "Cloudflare Workers AI proxy starter for Malibu",
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "scripts": {
+    "test": "node --test test/index.test.mjs"
+  },
+  "homepage": "https://malibu.tech/console/keys/?ref=ghcfworkers",
+  "repository": "https://github.com/malibu-integrations/cloudflare-workers-malibu"
+}
